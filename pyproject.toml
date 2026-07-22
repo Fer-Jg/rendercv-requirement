@@ -1,0 +1,9 @@
+[project]
+name = "rendercv-uv"
+version = "0.1.0"
+description = "A utility repository to obtain the RenderCV dependency automatically through my extension :)"
+readme = "README.md"
+requires-python = ">=3.14"
+dependencies = [
+    "rendercv[full]==2.8",
+]
